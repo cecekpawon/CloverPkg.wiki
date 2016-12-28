@@ -1,9 +1,11 @@
 ```
 Theme
+
   Background
     Type                        String
     Path                        String
     Sharp                       Integer
+
   Banner                        String / Dict
     Path                        String
     ScreenEdgeX                 String
@@ -12,6 +14,7 @@ Theme
     DistanceFromScreenEdgeY%    Integer
     NudgeX                      Integer
     NudgeY                      Integer
+
   Badges
     Swap                        Boolean
     Show                        Boolean
@@ -19,9 +22,11 @@ Theme
     OffsetX                     Integer
     OffsetY                     Integer
     Scale                       Integer
+
   Origination
     DesignWidth                 Integer
     DesignHeight                Integer
+
   Layout
     BannerOffset                Integer
     ButtonOffset                Integer
@@ -33,6 +38,7 @@ Theme
     SelectionBigWidth           Integer
     SelectionSmallWidth         Integer
     PruneScrollRows             Integer
+
   Components
     Banner                      Boolean
     Functions                   Boolean
@@ -40,6 +46,7 @@ Theme
     Reset                       Boolean
     Shutdown                    Boolean
     Exit                        Boolean
+
   Selection
     TextColor                   Integer
     Color                       Integer
@@ -48,17 +55,20 @@ Theme
     Indicator                   String
     OnTop                       Boolean
     ChangeNonSelectedGrey       Boolean
+
   Scroll
     Width                       Integer
     Height                      Integer
     BarHeight                   Integer
     ScrollHeight                Integer
+
   Font
     Type                        String
     Path                        String
     TextColor                   Integer
     CharWidth                   Integer
     CharRows                    Integer
+
   Anime
     ID                          Integer
     Path                        String
@@ -71,6 +81,7 @@ Theme
     NudgeX                      Integer
     NudgeY                      Integer
     Once                        Boolean
+
   Icon
     Format                      String
 ```
