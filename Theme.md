@@ -1,3 +1,4 @@
+```
 Theme
   Background
     Type                        String
@@ -72,3 +73,4 @@ Theme
     Once                        Boolean
   Icon
     Format                      String
+```
