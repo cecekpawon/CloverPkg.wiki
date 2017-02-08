@@ -1,246 +1,247 @@
 ```
-Boot
-  Arguments                     String
-  Timeout                       Integer
-  Fast                          Boolean
-  NoEarlyProgress               Boolean
-  DefaultVolume                 String
-  DefaultLoader                 String
-  Debug                         Boolean
-  NeverHibernate                Boolean
-  XMPDetection                  Boolean / String / Integer
-
-SystemParameters
-  InjectKexts                   Boolean
-  NoCaches                      Boolean
-
-KernelAndKextPatches
-  Debug                         Boolean
-  FakeCPUID                     Integer / HexString
-  AsusAICPUPM                   Boolean
-  KernelPm                      Boolean
-  ATIConnectorsController       String
-  ATIConnectorsData             Data / HexString
-  ATIConnectorsPatch            Data / HexString
-  ForceKextsToLoad              String Array
-  KextsToPatch                  Array
-    Name                        String
-    Comment                     String
-    Find                        Data / HexString
-    Replace                     Data / HexString
-    Disabled                    Boolean
-    MatchOS                     String, Commas
-    MatchBuild                  String, Commas
-    IsPlistPatch                Boolean
-  KernelToPatch                 Array
-    Comment                     String
-    Find                        Data / HexString
-    Replace                     Data / HexString
-    Disabled                    Boolean
-    MatchOS                     String, Commas
-    MatchBuild                  String, Commas
-
-GUI
-  TextOnly                      Boolean
-  ScreenResolution              String
-  Hide                          Array String
-  Theme                         String
-  Scan                          Boolean / Dict
-    Entries                     Boolean
-    Tool                        Boolean
-    Linux                       Boolean
-    Android                     Boolean
-  Custom                        Dict
-    Entries                     Array
-      Disabled                  Boolean
-      Volume                    String
-      Path                      String
-      Settings                  String
-      CommonSettings            Boolean
-      AddArguments              String
-      Arguments                 String
-      Title                     String
-      FullTitle                 String
-      Image                     String
-      ImageData                 Data
-      DriveImage                String
-      DriveImageData            Data
-      Hotkey                    String
-      Hidden                    String / Boolean
-      Type                      String
-      VolumeType                String / Array
-      InjectKexts               String / Boolean
-      NoCaches                  Boolean
-      SubEntries                Boolean / Array
-    Tool                        Array
-      Disabled                  Boolean
-      Volume                    String
-      Path                      String
-      Arguments                 String
-      Title                     String
-      FullTitle                 String
-      Image                     String
-      ImageData                 Data
-      Hotkey                    String
-      Hidden                    String / Boolean
-      VolumeType                String / Array
-
-SMBIOS
-  ProductName                   String
-  BiosVendor                    String
-  BiosVersion                   String
-  BiosReleaseDate               String
-  Manufacturer                  String
-  Version                       String
-  Family                        String
-  SerialNumber                  String
-  SmUUIDv                       String
-  BoardManufacturer             String
-  BoardSerialNumber             String
-  Board-ID                      String
-  BoardVersion                  String
-  BoardType                     String
-  LocationInChassis             String
-  ChassisManufacturer           String
-  ChassisAssetTag               String
-  ChassisType                   Integer
-  FirmwareFeatures              Integer
-  Trust                         Boolean
-  Memory
-    SlotCount                   Integer
-    Channels                    Integer
-    Modules
-      Slot                      String / Integer
-      Size                      Integer
-      Frequency                 Integer
-      Vendor                    String
-      Part                      String
-      Serial                    String
-      Type                      String
-  PlatformFeature               Integer
-  Slots
-    Device                      String
-    ID                          Integer
-    Type                        Integer
-    Name                        String
-
-Graphics
-  Inject                        Boolean / Dict
-    Intel                       Boolean
-    ATI                         Boolean
-    NVidia                      Boolean
-    VRAM                        Integer
-  LoadVBios                     Boolean
-  VideoPorts                    Integer
-  BootDisplay                   Integer
-  FBName                        String
-  NVCAP                         String
-  display-cfg                   String
-  DualLink                      Integer
-  CustomEDID                    Data
-  NvidiaSingle                  Boolean
-  ig-platform-id                HexString
-  snb-platform-id               HexString
-
-Devices
-  SetIntelBacklight             Boolean
-  Inject                        Boolean
-  Properties                    String
-  NoDefaultProperties           Boolean
-  UseIntelHDMI                  Boolean
-  Arbitrary                     Array
-    Comment                     String
-    PciAddr                     String
-    CustomProperties            Array
-      Key                       String
-      Value                     String / Integer / Data
-  AddProperties                 Array
-    Device                      String
-    Key                         String
-    Value                       String / Integer / Data
-  FakeID                        Dict
-    ATI                         String
-    NVidia                      String
-    IntelGFX                    String
-    LAN                         String
-    WIFI                        String
-  Audio
-    Inject                      Integer / String
-
 ACPI
+  DisabledAML                   Array String
   DropTables                    Array
+    Length                      Integer
     Signature                   String
     TableId                     String
-    Length                      Integer
   DSDT
     Debug                       Boolean
-    Name                        String
+    DropOEM_DSM                 Integer / Dict
+      ATI                       Boolean
+      Firewire                  Boolean
+      HDA                       Boolean
+      HDMI                      Boolean
+      IDE                       Boolean
+      IntelGFX                  Boolean
+      LAN                       Boolean
+      LPC                       Boolean
+      NVidia                    Boolean
+      SATA                      Boolean
+      SmBUS                     Boolean
+      USB                       Boolean
+      WIFI                      Boolean
     FixMask                     Integer
     Fixes
+      AddHDMI_8000000           Boolean
+      AddIMEI_80000             Boolean
       AddMCHC_0008              Boolean
       AddPNLF_1000000           Boolean
-      AddHDMI_8000000           Boolean
-      FixDisplay_0100           Boolean
-      FixLAN_2000               Boolean
-      FixAirport_4000           Boolean
-      FixHDA_8000               Boolean
       FIX_INTELGFX_100000       Boolean
+      FixAirport_4000           Boolean
+      FixDisplay_0100           Boolean
+      FixHDA_8000               Boolean
+      FixLAN_2000               Boolean
+    Name                        String
     Patches                     Array
       Comment                   String
       Disabled                  Boolean
       Find                      Data
       Replace                   Data
-    ReuseFFFF Boolean
-    DropOEM_DSM   Integer / Dict
-      ATI                       Boolean
-      NVidia                    Boolean
-      IntelGFX                  Boolean
-      HDA                       Boolean
-      HDMI                      Boolean
-      SATA                      Boolean
-      LAN                       Boolean
-      WIFI                      Boolean
-      USB                       Boolean
-      LPC                       Boolean
-      SmBUS                     Boolean
-      Firewire                  Boolean
-      IDE                       Boolean
-  SSDT
-    Generate                    Boolean / Dict
-      PStates                   Boolean
-      CStates                   Boolean
-    DropOem                     Boolean
-    EnableC7                    Boolean
-    EnableC6                    Boolean
-    EnableC4                    Boolean
-    EnableC2                    Boolean
-    DoubleFirstState            Boolean
-    MinMultiplier               Integer
-    MaxMultiplier               Integer
-    PluginType                  Integer
-    DropMCFG                    Boolean
-    smartUPS                    Boolean
-  DisabledAML                   Array String
+    ReuseFFFF                   Boolean
   SortedOrder                   Array String
+  SSDT
+    DoubleFirstState            Boolean
+    DropMCFG                    Boolean
+    DropOem                     Boolean
+    EnableC2                    Boolean
+    EnableC4                    Boolean
+    EnableC6                    Boolean
+    EnableC7                    Boolean
+    Generate                    Boolean / Dict
+      CStates                   Boolean
+      PStates                   Boolean
+    MaxMultiplier               Integer
+    MinMultiplier               Integer
+    PluginType                  Integer
+    smartUPS                    Boolean
+
+Boot
+  Arguments                     String
+  Debug                         Boolean
+  DefaultLoader                 String
+  DefaultVolume                 String
+  Fast                          Boolean
+  NeverHibernate                Boolean
+  NoEarlyProgress               Boolean
+  Timeout                       Integer
+  XMPDetection                  Boolean / String / Integer
 
 CPU
-  QPI                           Integer
-  FrequencyMHz                  Integer
-  Type                          Integer
-  QEMU                          Boolean
-  UseARTFrequency               Boolean
   BusSpeedkHz                   Integer
+  FrequencyMHz                  Integer
   Latency                       Integer
+  QEMU                          Boolean
+  QPI                           Integer
   TurboDisable                  Boolean
+  Type                          Integer
+  UseARTFrequency               Boolean
+
+Devices
+  AddProperties                 Array
+    Device                      String
+    Key                         String
+    Value                       String / Integer / Data
+  Arbitrary                     Array
+    Comment                     String
+    CustomProperties            Array
+      Key                       String
+      Value                     String / Integer / Data
+    PciAddr                     String
+  Audio
+    Inject                      Integer / String
+  DeviceProperties              Dict
+    Disabled                    Boolean
+    Properties                  String
+  FakeID                        Dict
+    ATI                         String
+    IntelGFX                    String
+    LAN                         String
+    NVidia                      String
+    WIFI                        String
+  NoDefaultProperties           Boolean
+  SetIntelBacklight             Boolean
+  UseIntelHDMI                  Boolean
+
+Graphics
+  Inject                        Boolean / Dict
+    ATI                         Boolean
+    Intel                       Boolean
+    NVidia                      Boolean
+  BootDisplay                   Integer
+  CustomEDID                    Data
+  display-cfg                   String
+  DualLink                      Integer
+  FBName                        String
+  ig-platform-id                HexString
+  LoadVBios                     Boolean
+  NVCAP                         String
+  NvidiaSingle                  Boolean
+  snb-platform-id               HexString
+  VideoPorts                    Integer
+  VRAM                          Integer
+
+GUI
+  Custom                        Dict
+    Entries                     Array
+      AddArguments              String
+      Arguments                 String
+      CommonSettings            Boolean
+      Disabled                  Boolean
+      DriveImage                String
+      DriveImageData            Data
+      FullTitle                 String
+      Hidden                    String / Boolean
+      Hotkey                    String
+      Image                     String
+      ImageData                 Data
+      InjectKexts               String / Boolean
+      NoCaches                  Boolean
+      Path                      String
+      Settings                  String
+      SubEntries                Boolean / Array
+      Title                     String
+      Type                      String
+      Volume                    String
+      VolumeType                String / Array
+  Hide                          Array String
+  Scan                          Boolean / Dict
+    Entries                     Boolean
+    Tool                        Boolean
+    Linux                       Boolean
+    Android                     Boolean
+    Tool                        Array
+      Arguments                 String
+      Disabled                  Boolean
+      FullTitle                 String
+      Hidden                    String / Boolean
+      Hotkey                    String
+      Image                     String
+      ImageData                 Data
+      Path                      String
+      Title                     String
+      Volume                    String
+      VolumeType                String / Array
+  ScreenResolution              String
+  TextOnly                      Boolean
+  Theme                         String
+
+KernelAndKextPatches
+  AsusAICPUPM                   Boolean
+  ATIConnectorsController       String
+  ATIConnectorsData             Data / HexString
+  ATIConnectorsPatch            Data / HexString
+  Debug                         Boolean
+  FakeCPUID                     Integer / HexString
+  ForceKextsToLoad              String Array
+  KernelPm                      Boolean
+  KernelToPatch                 Array
+    Comment                     String
+    Disabled                    Boolean
+    Find                        Data / HexString
+    MatchBuild                  String, Commas
+    MatchOS                     String, Commas
+    Replace                     Data / HexString
+  KextsToPatch                  Array
+    Comment                     String
+    Disabled                    Boolean
+    Find                        Data / HexString
+    IsPlistPatch                Boolean
+    MatchBuild                  String, Commas
+    MatchOS                     String, Commas
+    Name                        String
+    Replace                     Data / HexString
 
 RtVariables
-  ROM                           String
-  MLB                           String
-  CsrActiveConfig               Integer
   BooterConfig                  Integer
+  CsrActiveConfig               Integer
+  MLB                           String
+  ROM                           String
+
+SMBIOS
+  BiosReleaseDate               String
+  BiosVendor                    String
+  BiosVersion                   String
+  Board-ID                      String
+  BoardManufacturer             String
+  BoardSerialNumber             String
+  BoardType                     String
+  BoardVersion                  String
+  ChassisAssetTag               String
+  ChassisManufacturer           String
+  ChassisType                   Integer
+  Family                        String
+  FirmwareFeatures              Integer
+  FirmwareFeaturesMask          Integer
+  LocationInChassis             String
+  Manufacturer                  String
+  Memory
+    SlotCount                   Integer
+    Channels                    Integer
+    Modules
+      Frequency                 Integer
+      Part                      String
+      Serial                    String
+      Size                      Integer
+      Slot                      String / Integer
+      Type                      String
+      Vendor                    String
+  PlatformFeature               Integer
+  ProductName                   String
+  SerialNumber                  String
+  Slots
+    Device                      String
+    ID                          Integer
+    Name                        String
+    Type                        Integer
+  SmUUIDv                       String
+  Trust                         Boolean
+  Version                       String
 
 SystemParameters
   BacklightLevel                Integer
   CustomUUID                    String
+  InjectKexts                   Boolean
   InjectSystemID                Boolean
+  NoCaches                      Boolean
 ```
