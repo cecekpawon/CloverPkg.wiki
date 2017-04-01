@@ -81,7 +81,4 @@ Theme
     NudgeX                      Integer
     NudgeY                      Integer
     Once                        Boolean
-
-  Icon
-    Format                      String
 ```

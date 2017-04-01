@@ -38,6 +38,7 @@ ACPI
       Disabled                  Boolean
       Find                      Data
       Replace                   Data
+      Wildcard                  Integer / HexString
     ReuseFFFF                   Boolean
   SortedOrder                   Array String
   SSDT
@@ -113,10 +114,10 @@ Graphics
   display-cfg                   String
   DualLink                      Integer
   FBName                        String
-  ig-platform-id                HexString
   LoadVBios                     Boolean
   NVCAP                         String
   NvidiaSingle                  Boolean
+  ig-platform-id                HexString
   snb-platform-id               HexString
   VideoPorts                    Integer
   VRAM                          Integer
@@ -165,8 +166,13 @@ GUI
   ScreenResolution              String
   TextOnly                      Boolean
   Theme                         String
+  DarwinDiskTemplate            String
+  DarwinRecoveryDiskTemplate    String
+  DarwinInstallerDiskTemplate   String
+  LinuxDiskTemplate             String
+  WindowsDiskTemplate           String
 
-KernelAndKextPatches
+Patches
   AsusAICPUPM                   Boolean
   ATIConnectorsController       String
   ATIConnectorsData             Data / HexString
@@ -179,18 +185,27 @@ KernelAndKextPatches
     Comment                     String
     Disabled                    Boolean
     Find                        Data / HexString
+    Replace                     Data / HexString
     MatchBuild                  String, Commas
     MatchOS                     String, Commas
-    Replace                     Data / HexString
+    Wildcard                    Integer / HexString
   KextsToPatch                  Array
+    Name                        String
     Comment                     String
     Disabled                    Boolean
     Find                        Data / HexString
+    Replace                     Data / HexString
     IsPlistPatch                Boolean
     MatchBuild                  String, Commas
     MatchOS                     String, Commas
-    Name                        String
+    Wildcard                    Integer / HexString
+  BooterToPatch                 Array
+    Comment                     String
+    Disabled                    Boolean
+    Find                        Data / HexString
     Replace                     Data / HexString
+    MatchOS                     String, Commas
+    Wildcard                    Integer / HexString
 
 RtVariables
   BooterConfig                  Integer
@@ -234,7 +249,7 @@ SMBIOS
     ID                          Integer
     Name                        String
     Type                        Integer
-  SmUUIDv                       String
+  SmUUID                        String
   Trust                         Boolean
   Version                       String
 
@@ -244,4 +259,5 @@ SystemParameters
   InjectKexts                   Boolean
   InjectSystemID                Boolean
   NoCaches                      Boolean
+  MacAddress                    String
 ```
