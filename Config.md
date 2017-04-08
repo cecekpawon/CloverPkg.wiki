@@ -55,11 +55,10 @@ ACPI
     MaxMultiplier               Integer
     MinMultiplier               Integer
     PluginType                  Integer
-    smartUPS                    Boolean
+    SmartUPS                    Boolean
 
 Boot
   Arguments                     String
-  Debug                         Boolean
   DefaultLoader                 String
   DefaultVolume                 String
   Fast                          Boolean
