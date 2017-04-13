@@ -71,7 +71,6 @@ CPU
   BusSpeedkHz                   Integer
   FrequencyMHz                  Integer
   Latency                       Integer
-  QEMU                          Boolean
   QPI                           Integer
   TurboDisable                  Boolean
   Type                          Integer
@@ -259,4 +258,5 @@ SystemParameters
   InjectSystemID                Boolean
   NoCaches                      Boolean
   MacAddress                    String
+  DisableDrivers                String / Array
 ```
