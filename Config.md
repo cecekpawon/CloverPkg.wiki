@@ -87,8 +87,7 @@ Devices
       Key                       String
       Value                     String / Integer / Data
     PciAddr                     String
-  Audio
-    Inject                      Integer / String
+  BacklightLevel                Integer
   DeviceProperties              Dict
     Disabled                    Boolean
     Properties                  String
@@ -98,6 +97,7 @@ Devices
     LAN                         String
     NVidia                      String
     WIFI                        String
+  HDALayoutId                   Integer / String
   NoDefaultProperties           Boolean
   SetIntelBacklight             Boolean
   UseIntelHDMI                  Boolean
@@ -252,10 +252,7 @@ SMBIOS
   Version                       String
 
 SystemParameters
-  BacklightLevel                Integer
-  CustomUUID                    String
   InjectKexts                   Boolean
-  InjectSystemID                Boolean
   NoCaches                      Boolean
   MacAddress                    String
   DisableDrivers                String / Array
