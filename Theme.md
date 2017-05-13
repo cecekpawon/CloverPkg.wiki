@@ -82,3 +82,41 @@ Theme
     NudgeY                      Integer
     Once                        Boolean
 ```
+
+## Example
+
+```xml
+<key>Theme</key>
+<dict>
+  <key>Font</key>
+  <dict>
+    <key>TextColor</key>
+    <string>0x8d9ec3ff</string>
+  </dict>
+  <key>Layout</key>
+  <dict>
+    <key>PruneScrollRows</key>
+    <integer>5</integer>
+  </dict>
+  <key>Selection</key>
+  <dict>
+    <key>Color</key>
+    <string>0x283146ff</string>
+    <key>TextColor</key>
+    <string>0xe2ebfcff</string>
+  </dict>
+</dict>
+```
+
+## Screenshot
+
+[[assets/hehe.png]]
+
+## Explanations
+
+Parent | Key | Value | Description
+:--- | :--- | :--- | :---
+Font | TextColor | Hex String | Static text color in 0xRRGGBBAA format
+Layout | PruneScrollRows | Integer | Custom bottom spaces (RowHeight * Value)
+Selection | Color | Hex String | Hover background color in 0xRRGGBBAA format
+Selection | TextColor | Hex String | Hover text color in 0xRRGGBBAA format
