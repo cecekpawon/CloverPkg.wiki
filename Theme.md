@@ -110,7 +110,7 @@ Theme
 
 ## Screenshot
 
-[[assets/hehe.png]]
+[[assets/theme-1.png]]
 
 ## Explanations
 
