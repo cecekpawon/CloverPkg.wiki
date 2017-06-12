@@ -41,7 +41,6 @@ cd src
 git clone https://github.com/tianocore/edk2.git
 cd edk2
 git clone https://github.com/cecekpawon/CloverPkg.git
-
 ```
 
 [[assets/compile-darwin.gif]]
@@ -72,7 +71,6 @@ cd edk2
 git clone https://github.com/cecekpawon/CloverPkg.git
 cd BaseTools\Bin
 git clone https://github.com/tianocore/edk2-BaseTools-win32 Win32
-
 ```
 
 [[assets/compile-windows.gif]]

@@ -115,6 +115,7 @@ Graphics
   LoadVBios                     Boolean
   NVCAP                         String
   NvidiaSingle                  Boolean
+  NvidiaNoEFI                   Boolean
   ig-platform-id                HexString
   snb-platform-id               HexString
   VideoPorts                    Integer
