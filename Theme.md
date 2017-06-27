@@ -38,6 +38,7 @@ Theme
     SelectionBigWidth           Integer
     SelectionSmallWidth         Integer
     PruneScrollRows             Integer
+    IconScale                   Integer
 
   Components
     Banner                      Boolean
@@ -118,5 +119,6 @@ Parent | Key | Value | Description
 :--- | :--- | :--- | :---
 Font | TextColor | Hex String | Static text color in 0xRRGGBBAA format
 Layout | PruneScrollRows | Integer | Custom bottom spaces (RowHeight * Value)
+Layout | IconScale | Integer | Scaling Volume & Tool icons
 Selection | Color | Hex String | Hover background color in 0xRRGGBBAA format
 Selection | TextColor | Hex String | Hover text color in 0xRRGGBBAA format
