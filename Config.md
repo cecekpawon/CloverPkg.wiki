@@ -23,15 +23,16 @@ ACPI
       WIFI                      Boolean
     FixMask                     Integer
     Fixes
-      AddHDMI_8000000           Boolean
-      AddIMEI_80000             Boolean
-      AddMCHC_0008              Boolean
-      AddPNLF_1000000           Boolean
-      FIX_INTELGFX_100000       Boolean
-      FixAirport_4000           Boolean
-      FixDisplay_0100           Boolean
-      FixHDA_8000               Boolean
-      FixLAN_2000               Boolean
+      AddHDMI                   Boolean
+      AddMCHC                   Boolean
+      AddPNLF                   Boolean
+      FixAirport                Boolean
+      FixDisplay                Boolean
+      AddIMEI                   Boolean
+      FixIntelGFX               Boolean
+      FixLAN                    Boolean
+      FixHDA                    Boolean
+      FixHeader                 Boolean
     Name                        String
     Patches                     Array
       Comment                   String
