@@ -181,6 +181,7 @@ Patches
   FakeCPUID                     Integer / HexString
   ForceKextsToLoad              String Array
   KernelPm                      Boolean
+  KernelPatchesWholePrelinked   Boolean
   KernelToPatch                 Array
     Comment                     String
     Disabled                    Boolean
