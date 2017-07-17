@@ -50,7 +50,7 @@ ACPI
     EnableC4                    Boolean
     EnableC6                    Boolean
     EnableC7                    Boolean
-    Generate                    Boolean / Dict
+    GenerateCPUStates           Boolean / Dict
       CStates                   Boolean
       PStates                   Boolean
     MaxMultiplier               Integer
