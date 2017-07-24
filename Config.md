@@ -243,6 +243,7 @@ SMBIOS
       Type                      String
       Vendor                    String
   PlatformFeature               Integer
+  PlatformUUID                  String
   ProductName                   String
   SerialNumber                  String
   Slots
@@ -250,7 +251,7 @@ SMBIOS
     ID                          Integer
     Name                        String
     Type                        Integer
-  SmUUID                        String
+  SystemID                      String
   Trust                         Boolean
   Version                       String
 
