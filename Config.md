@@ -23,16 +23,16 @@ ACPI
       WIFI                      Boolean
     FixMask                     Integer
     Fixes
-      AddHDMI                   Boolean
-      AddMCHC                   Boolean
-      AddPNLF                   Boolean
-      FixAirport                Boolean
-      FixDisplay                Boolean
-      AddIMEI                   Boolean
-      FixIntelGFX               Boolean
-      FixLAN                    Boolean
-      FixHDA                    Boolean
-      FixHeader                 Boolean
+      FIX_HDMI                  Boolean
+      FIX_MCHC                  Boolean
+      FIX_PNLF                  Boolean
+      FIX_WIFI                  Boolean
+      FIX_DISPLAY               Boolean
+      FIX_IMEI                  Boolean
+      FIX_INTELGFX              Boolean
+      FIX_LAN                   Boolean
+      FIX_HDA                   Boolean
+      FIX_HEADER                Boolean
     Name                        String
     Patches                     Array
       Comment                   String
@@ -256,8 +256,9 @@ SMBIOS
   Version                       String
 
 SystemParameters
-  InjectKexts                   Boolean
-  NoCaches                      Boolean
-  MacAddress                    String
+  BlockKextCaches               String / Array
   DisableDrivers                String / Array
+  InjectKexts                   Boolean
+  MacAddress                    String
+  NoCaches                      Boolean
 ```
