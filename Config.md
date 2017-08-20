@@ -1,6 +1,6 @@
 ```
 ACPI
-  DisabledAML                   Array String
+  Disabled                      Array String
   DropTables                    Array
     Length                      Integer
     Signature                   String
@@ -63,7 +63,6 @@ Boot
   DefaultLoader                 String
   DefaultVolume                 String
   Fast                          Boolean
-  NeverHibernate                Boolean
   NoEarlyProgress               Boolean
   Timeout                       Integer
   XMPDetection                  Boolean / String / Integer
@@ -110,7 +109,6 @@ Graphics
     NVidia                      Boolean
   BootDisplay                   Integer
   CustomEDID                    Data
-  display-cfg                   String
   DualLink                      Integer
   FBName                        String
   LoadVBios                     Boolean
@@ -118,7 +116,6 @@ Graphics
   NvidiaSingle                  Boolean
   NvidiaNoEFI                   Boolean
   ig-platform-id                HexString
-  snb-platform-id               HexString
   VideoPorts                    Integer
   VRAM                          Integer
 
@@ -177,6 +174,13 @@ Patches
   ATIConnectorsController       String
   ATIConnectorsData             Data / HexString
   ATIConnectorsPatch            Data / HexString
+  BooterToPatch                 Array
+    Comment                     String
+    Disabled                    Boolean
+    Find                        Data / HexString
+    MatchOS                     String, Commas
+    Replace                     Data / HexString
+    Wildcard                    Integer / HexString
   Debug                         Boolean
   FakeCPUID                     Integer / HexString
   ForceKextsToLoad              String Array
@@ -186,27 +190,28 @@ Patches
     Comment                     String
     Disabled                    Boolean
     Find                        Data / HexString
-    Replace                     Data / HexString
     MatchBuild                  String, Commas
     MatchOS                     String, Commas
+    Replace                     Data / HexString
     Wildcard                    Integer / HexString
   KextsToPatch                  Array
-    Name                        String
     Comment                     String
     Disabled                    Boolean
     Find                        Data / HexString
-    Replace                     Data / HexString
     IsPlistPatch                Boolean
     MatchBuild                  String, Commas
     MatchOS                     String, Commas
+    Name                        String
+    Replace                     Data / HexString
     Wildcard                    Integer / HexString
-  BooterToPatch                 Array
+  IOPersonalitiesInjector       Array
     Comment                     String
     Disabled                    Boolean
-    Find                        Data / HexString
-    Replace                     Data / HexString
+    IOKitPersonalities          Dict
+    MatchBuild                  String, Commas
     MatchOS                     String, Commas
-    Wildcard                    Integer / HexString
+    Name                        String
+    OSBundleRequired            String
 
 RtVariables
   BooterConfig                  Integer
